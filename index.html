@@ -1,189 +1,149 @@
 <!DOCTYPE html>
+<!--
+  CÁCH THÊM ẢNH TRÊN GITHUB
+  1. Trong repo: Add file > Upload files. Kéo cả thư mục "images" từ máy vào rồi Commit.
+  2. Đặt đúng tên (chữ thường, đuôi .jpg): banner.jpg, ngay1.jpg, ngay2.jpg, ngay3.jpg, amthuc.jpg
+  3. Nên dùng ảnh ngang: banner rộng khoảng 1920px, ảnh khác khoảng 900px, mỗi ảnh dưới 400KB.
+  4. Chỉ dùng ảnh bạn tự chụp hoặc ảnh được phép sử dụng.
+  Trước khi đăng: thay SO_DIEN_THOAI (2 chỗ) bằng số thật, viết liền, ví dụ 0912345678.
+-->
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Giới thiệu Tour Đà Nẵng - Hội An 3N2Đ</title>
-  <style>
-    :root {
-      --primary: #64192f;
-      --primary-dark: #471020;
-      --accent: #e6b84c;
-      --bg: #fdf9f4;
-      --card: #ffffff;
-      --text: #24191c;
-      --muted: #6b5c61;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-    }
-    .container {
-      max-width: 480px;
-      margin: 0 auto;
-      min-height: 100vh;
-      background: var(--card);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    }
-    .hero {
-      background: linear-gradient(155deg, var(--primary-dark), var(--primary));
-      color: #fff;
-      padding: 28px 20px 24px;
-      border-bottom: 4px solid var(--accent);
-    }
-    .badge {
-      display: inline-block;
-      background: rgba(230, 184, 76, 0.2);
-      border: 1px solid var(--accent);
-      color: #ffe39c;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    .hero h1 {
-      font-size: 24px;
-      line-height: 1.25;
-      margin-bottom: 8px;
-    }
-    .hero p {
-      font-size: 14px;
-      color: #f6e8ec;
-    }
-    .section {
-      padding: 20px;
-      border-bottom: 1px dashed #eadde1;
-    }
-    .section-title {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
-    .day-card {
-      background: #fcf7f8;
-      border-left: 4px solid var(--primary);
-      border-radius: 8px;
-      padding: 12px 14px;
-      margin-bottom: 12px;
-    }
-    .day-card h3 {
-      font-size: 15px;
-      color: var(--primary-dark);
-      margin-bottom: 4px;
-    }
-    .day-card p {
-      font-size: 13.5px;
-      color: var(--text);
-    }
-    .highlights {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      font-size: 14px;
-    }
-    .highlights li {
-      background: #fffaf0;
-      border: 1px solid #f3dfb0;
-      padding: 9px 12px;
-      border-radius: 8px;
-    }
-    .price-box {
-      background: #fff6e0;
-      border: 1.5px solid var(--accent);
-      border-radius: 12px;
-      padding: 16px;
-      text-align: center;
-    }
-    .price-main {
-      font-size: 22px;
-      font-weight: 900;
-      color: var(--primary);
-      margin: 4px 0;
-    }
-    .price-note {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    .cta-group {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      padding: 18px 20px 28px;
-      background: #fff;
-    }
-    .btn {
-      display: block;
-      text-align: center;
-      text-decoration: none;
-      padding: 13px 12px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 14px;
-    }
-    .btn-zalo {
-      background: var(--primary);
-      color: #fff;
-    }
-    .btn-call {
-      background: var(--accent);
-      color: #24191c;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đà Nẵng – Hội An | Hành trình 3 Ngày 2 Đêm</title>
+<meta name="description" content="Tour Đà Nẵng – Hội An 3N2Đ, bay thẳng, khách sạn 4 sao, từ 5,9 triệu/khách.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--do:#64192f;--dam:#3f0f1e;--vang:#e6b84c;--sang:#ffd964;--nen:#fdf9f4;--chu:#2b2023;--mo:#6d5c61;--bong:0 8px 28px rgba(100,25,47,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--nen);color:var(--chu);line-height:1.65}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--sang);outline-offset:2px}
+.khung{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:9;background:var(--dam);color:#fff}
+nav .khung{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{color:var(--sang)}
+nav div{display:flex;gap:18px;font-size:.9rem;font-weight:500}
+nav a{padding:6px 0}
+nav a:hover{color:var(--sang)}
+header{position:relative;min-height:540px;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(135deg,var(--dam),var(--do));overflow:hidden}
+header>img{position:absolute;inset:0}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(63,15,30,.95),rgba(63,15,30,.55) 55%,rgba(63,15,30,.2))}
+header .khung{position:relative;z-index:1;width:100%;padding-top:80px;padding-bottom:36px}
+h1{font-size:clamp(2.2rem,7vw,4.2rem);font-weight:800;line-height:1.15}
+.phu{font-size:clamp(1.1rem,3vw,1.5rem);color:var(--sang);font-weight:500}
+header p.mota{max-width:560px;margin-top:10px}
+.so{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border-top:2px solid var(--vang);max-width:620px}
+.so div{padding-top:12px;font-size:.85rem}
+.so strong{display:block;font-size:clamp(1.45rem,5vw,2.3rem);color:var(--sang);line-height:1.3}
+section{padding-top:56px}
+h2{color:var(--do);font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.3;margin-bottom:22px}
+.ngay{position:relative;padding:0 0 26px 28px;border-left:3px solid var(--vang)}
+.ngay::before{content:"";position:absolute;left:-10px;top:24px;width:17px;height:17px;border-radius:50%;background:var(--do);border:4px solid var(--sang)}
+.ngay:last-child{border-color:transparent;padding-bottom:0}
+.the{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--bong)}
+.the figure{height:200px}
+.the>div{flex:1;padding:20px 22px}
+.the small{color:var(--mo);font-weight:500}
+h3{color:var(--do);font-size:1.2rem;line-height:1.4;margin:2px 0 8px}
+.goi{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.goi article{background:#fff;border:1px solid #f1e3c4;border-radius:14px;padding:20px;box-shadow:var(--bong)}
+.goi h3{font-size:1.05rem}
+.amthuc{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.amthuc figure{width:220px;height:140px;border-radius:12px;overflow:hidden}
+.amthuc div{flex:1;min-width:220px}
+.gia{margin-top:56px;background:#fff6dd;border:2px solid var(--vang);border-radius:22px;padding:34px 20px;text-align:center}
+.gia h2{margin-bottom:4px;font-size:1.3rem}
+.gia strong{display:block;font-size:clamp(2.1rem,8vw,3.6rem);color:var(--do);font-weight:800;line-height:1.3}
+.gia p{max-width:600px;margin:6px auto 0;color:var(--mo)}
+.lienhe{margin-top:56px;background:var(--do);color:#fff;text-align:center;padding:48px 0}
+.lienhe h2{color:#fff;margin-bottom:8px}
+.nut{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:24px}
+.nut a{flex:1 1 220px;max-width:280px;padding:15px;border-radius:12px;font-weight:700;background:var(--sang);color:var(--dam)}
+.nut a+a{background:transparent;color:#fff;border:2px solid var(--vang)}
+footer{background:var(--dam);color:#e9d9de;text-align:center;font-size:.85rem;padding:18px}
+@media(min-width:760px){
+  .the{flex-direction:row;min-height:220px}
+  .the figure{width:42%;height:auto;position:relative}
+  .the figure img{position:absolute;inset:0}
+  .the>div{align-self:center;padding:28px 32px}
+}
+@media(max-width:420px){nav b{display:none}nav div{width:100%;justify-content:space-around}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header class="hero">
-      <div class="badge">HÀNH TRÌNH 3 NGÀY 2 ĐÊM</div>
-      <h1>ĐÀ NẴNG – HỘI AN</h1>
-      <p>Chỉ nghỉ 1 ngày Thứ Sáu, trọn 60 giờ nghỉ dưỡng. Lộ trình một chiều thuận tiện, không quay lại đường cũ.</p>
-    </header>
 
-    <section class="section">
-      <div class="section-title">Lịch trình nổi bật</div>
-      <div class="day-card">
-        <h3>Ngày 1: Khám phá Hội An</h3>
-        <p>Chùa Linh Ứng, Ngũ Hành Sơn, dạo phố cổ Hội An và thả hoa đăng buổi tối.</p>
-      </div>
-      <div class="day-card">
-        <h3>Ngày 2: Bà Nà Hills &amp; Biển Mỹ Khê</h3>
-        <p>Check-in Cầu Vàng, Làng Pháp, tắm biển Mỹ Khê và ngắm Cầu Rồng phun lửa.</p>
-      </div>
-      <div class="day-card">
-        <h3>Ngày 3: Rừng dừa &amp; Mua sắm</h3>
-        <p>Trải nghiệm thuyền thúng Rừng dừa Bảy Mẫu, Công viên APEC, mua đặc sản tại Chợ Hàn.</p>
-      </div>
-    </section>
+<nav><div class="khung">
+  <b>Đà Nẵng – Hội An</b>
+  <div><a href="#lichtrinh">Lịch trình</a><a href="#trongoi">Trọn gói</a><a href="#lienhe">Liên hệ</a></div>
+</div></nav>
 
-    <section class="section">
-      <div class="section-title">Điểm cộng trọn gói</div>
-      <ul class="highlights">
-        <li>✈️ Bay thẳng: Đi 08:30, về 17:30, hạ cánh Nội Bài 18:50.</li>
-        <li>🏨 Khách sạn 4 sao: 2 đêm sát biển, thuận tiện đi cả Đà Nẵng và Hội An.</li>
-        <li>🍜 Ẩm thực xứ Quảng: 5 bữa chính không trùng món (mì Quảng, cao lầu, hải sản).</li>
-        <li>🛡️ HDV đồng hành suốt tuyến, bảo hiểm du lịch &amp; hỗ trợ y tế.</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <div class="section-title">Giá dự kiến mỗi khách</div>
-      <div class="price-box">
-        <div class="price-main">5,91 – 8,215 triệu đ</div>
-        <p class="price-note">Gồm vé máy bay khứ hồi, xe đưa đón, 2 đêm KS 4 sao, các bữa ăn, HDV và bảo hiểm. Trẻ em 50–75% giá người lớn (giá thay đổi theo mùa).</p>
-      </div>
-    </section>
-
-    <div class="cta-group">
-      <!-- Thay SO_DIEN_THOAI bằng số Zalo của bạn, ví dụ 0912345678 -->
-      <a class="btn btn-zalo" href="https://zalo.me/SO_DIEN_THOAI">Chat Zalo tư vấn</a>
-      <a class="btn btn-call" href="tel:SO_DIEN_THOAI">Gọi giữ chỗ</a>
+<header>
+  <img src="./images/banner.jpg" alt="Phong cảnh Đà Nẵng – Hội An" onerror="this.remove()">
+  <div class="khung">
+    <h1>ĐÀ NẴNG – HỘI AN</h1>
+    <p class="phu">Hành trình 3 Ngày 2 Đêm</p>
+    <p class="mota">Chỉ xin nghỉ 1 ngày Thứ Sáu, có trọn 60 giờ nghỉ dưỡng cuối tuần. Lộ trình một chiều thuận tiện, không quay lại đường cũ.</p>
+    <div class="so">
+      <div><strong>3N2Đ</strong>Thứ Sáu – Chủ Nhật</div>
+      <div><strong>60 giờ</strong>nghỉ dưỡng</div>
+      <div><strong>5,9 triệu</strong>giá từ, mỗi khách</div>
     </div>
   </div>
+</header>
+
+<main class="khung">
+<section id="lichtrinh">
+  <h2>Lịch trình chi tiết</h2>
+  <div class="ngay"><article class="the">
+    <figure><img src="./images/ngay1.jpg" alt="Phố cổ Hội An" loading="lazy" onerror="this.parentElement.remove()"></figure>
+    <div><small>Thứ Sáu</small><h3>Ngày 1: Khám phá Hội An</h3><p>Chùa Linh Ứng, Ngũ Hành Sơn, dạo phố cổ Hội An và thả hoa đăng buổi tối.</p></div>
+  </article></div>
+  <div class="ngay"><article class="the">
+    <figure><img src="./images/ngay2.jpg" alt="Cầu Vàng tại Bà Nà Hills" loading="lazy" onerror="this.parentElement.remove()"></figure>
+    <div><small>Thứ Bảy</small><h3>Ngày 2: Bà Nà Hills &amp; Biển Mỹ Khê</h3><p>Check-in Bà Nà Hills &amp; Cầu Vàng, Làng Pháp, tắm biển Mỹ Khê, ngắm Cầu Rồng phun lửa.</p></div>
+  </article></div>
+  <div class="ngay"><article class="the">
+    <figure><img src="./images/ngay3.jpg" alt="Thuyền thúng ở Rừng dừa Bảy Mẫu" loading="lazy" onerror="this.parentElement.remove()"></figure>
+    <div><small>Chủ Nhật</small><h3>Ngày 3: Rừng dừa &amp; Mua sắm</h3><p>Trải nghiệm thuyền thúng Rừng dừa Bảy Mẫu, Công viên APEC, mua đặc sản tại Chợ Hàn.</p></div>
+  </article></div>
+</section>
+
+<section id="trongoi">
+  <h2>Điểm cộng trọn gói</h2>
+  <div class="goi">
+    <article><h3>✈️ Bay thẳng</h3><p>Đi 08:30, về 17:30, hạ cánh Nội Bài 18:50.</p></article>
+    <article><h3>🏨 Khách sạn 4 sao</h3><p>Hai đêm sát biển, gần cả Đà Nẵng lẫn Hội An.</p></article>
+    <article><h3>🧭 Có HDV đồng hành</h3><p>Hỗ trợ từ sân bay đến từng điểm tham quan.</p></article>
+    <article><h3>🛡️ Bảo hiểm, y tế</h3><p>Bảo hiểm du lịch và phương án y tế khẩn cấp.</p></article>
+    <article class="amthuc">
+      <figure><img src="./images/amthuc.jpg" alt="Ẩm thực xứ Quảng" loading="lazy" onerror="this.parentElement.remove()"></figure>
+      <div><h3>🍜 Ẩm thực xứ Quảng</h3><p>5 bữa chính không trùng món (mì Quảng, cao lầu, hải sản).</p></div>
+    </article>
+  </div>
+  <div class="gia">
+    <h2>Giá trọn gói</h2>
+    <strong>Từ 5,9 triệu</strong>
+    <p><b>Khoảng 5,91 – 8,215 triệu đồng mỗi khách.</b><br>Trẻ em tính 50–75% giá người lớn. Giá có thể thay đổi theo mùa.</p>
+  </div>
+</section>
+</main>
+
+<section class="lienhe" id="lienhe">
+  <div class="khung">
+    <h2>Giữ chỗ cho cuối tuần của bạn</h2>
+    <p>Nhắn Zalo hoặc gọi để được tư vấn ngày khởi hành và giá.</p>
+    <div class="nut">
+      <a href="https://zalo.me/SO_DIEN_THOAI" target="_blank" rel="noopener">Tư vấn Zalo</a>
+      <a href="tel:SO_DIEN_THOAI">Gọi tư vấn</a>
+    </div>
+  </div>
+</section>
+
+<footer>Tour Đà Nẵng – Hội An 3 Ngày 2 Đêm</footer>
 </body>
 </html>
