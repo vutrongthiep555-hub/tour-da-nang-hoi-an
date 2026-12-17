@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu Tour Đà Nẵng - Hội An 3N2Đ</title>
+  <style>
+    :root {
+      --primary: #64192f;
+      --primary-dark: #471020;
+      --accent: #e6b84c;
+      --bg: #fdf9f4;
+      --card: #ffffff;
+      --text: #24191c;
+      --muted: #6b5c61;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--card);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .hero {
+      background: linear-gradient(155deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 28px 20px 24px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(230, 184, 76, 0.2);
+      border: 1px solid var(--accent);
+      color: #ffe39c;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      font-size: 14px;
+      color: #f6e8ec;
+    }
+    .section {
+      padding: 20px;
+      border-bottom: 1px dashed #eadde1;
+    }
+    .section-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .day-card {
+      background: #fcf7f8;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+    .day-card h3 {
+      font-size: 15px;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+    .day-card p {
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    .highlights {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+    .highlights li {
+      background: #fffaf0;
+      border: 1px solid #f3dfb0;
+      padding: 9px 12px;
+      border-radius: 8px;
+    }
+    .price-box {
+      background: #fff6e0;
+      border: 1.5px solid var(--accent);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .price-main {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--primary);
+      margin: 4px 0;
+    }
+    .price-note {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .cta-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 18px 20px 28px;
+      background: #fff;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .btn-zalo {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-call {
+      background: var(--accent);
+      color: #24191c;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">HÀNH TRÌNH 3 NGÀY 2 ĐÊM</div>
+      <h1>ĐÀ NẴNG – HỘI AN</h1>
+      <p>Chỉ nghỉ 1 ngày Thứ Sáu, trọn 60 giờ nghỉ dưỡng. Lộ trình một chiều thuận tiện, không quay lại đường cũ.</p>
+    </header>
+
+    <section class="section">
+      <div class="section-title">Lịch trình nổi bật</div>
+      <div class="day-card">
+        <h3>Ngày 1: Khám phá Hội An</h3>
+        <p>Chùa Linh Ứng, Ngũ Hành Sơn, dạo phố cổ Hội An và thả hoa đăng buổi tối.</p>
+      </div>
+      <div class="day-card">
+        <h3>Ngày 2: Bà Nà Hills &amp; Biển Mỹ Khê</h3>
+        <p>Check-in Cầu Vàng, Làng Pháp, tắm biển Mỹ Khê và ngắm Cầu Rồng phun lửa.</p>
+      </div>
+      <div class="day-card">
+        <h3>Ngày 3: Rừng dừa &amp; Mua sắm</h3>
+        <p>Trải nghiệm thuyền thúng Rừng dừa Bảy Mẫu, Công viên APEC, mua đặc sản tại Chợ Hàn.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Điểm cộng trọn gói</div>
+      <ul class="highlights">
+        <li>✈️ Bay thẳng: Đi 08:30, về 17:30, hạ cánh Nội Bài 18:50.</li>
+        <li>🏨 Khách sạn 4 sao: 2 đêm sát biển, thuận tiện đi cả Đà Nẵng và Hội An.</li>
+        <li>🍜 Ẩm thực xứ Quảng: 5 bữa chính không trùng món (mì Quảng, cao lầu, hải sản).</li>
+        <li>🛡️ HDV đồng hành suốt tuyến, bảo hiểm du lịch &amp; hỗ trợ y tế.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Giá dự kiến mỗi khách</div>
+      <div class="price-box">
+        <div class="price-main">5,91 – 8,215 triệu đ</div>
+        <p class="price-note">Gồm vé máy bay khứ hồi, xe đưa đón, 2 đêm KS 4 sao, các bữa ăn, HDV và bảo hiểm. Trẻ em 50–75% giá người lớn (giá thay đổi theo mùa).</p>
+      </div>
+    </section>
+
+    <div class="cta-group">
+      <!-- Thay SO_DIEN_THOAI bằng số Zalo của bạn, ví dụ 0912345678 -->
+      <a class="btn btn-zalo" href="https://zalo.me/SO_DIEN_THOAI">Chat Zalo tư vấn</a>
+      <a class="btn btn-call" href="tel:SO_DIEN_THOAI">Gọi giữ chỗ</a>
+    </div>
+  </div>
+</body>
+</html>
